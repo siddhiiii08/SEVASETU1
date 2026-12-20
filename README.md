@@ -1,4 +1,4 @@
-<<<<<<< HEAD
+
 # SevaSetu — Emergency Essentials Request and Distribution Portal
 
 A centralized, frontend-only React + Tailwind CSS portal connecting people in need (individuals, families, old-age homes, orphanages, and rural communities) with local donors, NGO coordinators, and delivery volunteers across Belagavi and Karnataka.
@@ -58,6 +58,6 @@ Open the local development server URL (port `3000`) in your browser.
 - `/admin/distributions` — Complete distribution audit records
 - `/admin/reports` — Totals by resource type & month with CSV export
 - `/admin/notifications` & `/admin/profile`
-=======
+
 # SEVASETU1
->>>>>>> bb1558f94e1bbf2fc76df39a1438877be0f9c58b
+bb1558f94e1bbf2fc76df39a1438877be0f9c58b
