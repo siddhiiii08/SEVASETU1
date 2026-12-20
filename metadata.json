@@ -1,0 +1,6 @@
+{
+  "name": "SevaSetu — Emergency Essentials Request & Distribution Portal",
+  "description": "A centralized humanitarian portal connecting people in need with donors, NGOs, and volunteers for emergency food, water, medicine, clothing, and blanket distribution.",
+  "requestFramePermissions": ["geolocation", "microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
